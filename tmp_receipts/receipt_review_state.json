@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "dir": "tmp_receipts",
+  "saved_at": "x",
+  "summary": {
+    "kept_count": 1,
+    "total_amount": "10.00",
+    "corrected_count": 1
+  },
+  "items": [
+    {
+      "filename": "r1.png",
+      "keep": true,
+      "predicted_amount": "1.00",
+      "final_amount": "10.00",
+      "corrected": true
+    },
+    {
+      "filename": "r2.png",
+      "keep": false,
+      "predicted_amount": null,
+      "final_amount": null,
+      "corrected": false
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+2025-12-26 05:53:13 INFO receipt_review Starting receipt review (dir=sep)
+2025-12-26 05:53:13 INFO receipt_review Found 17 images
+2025-12-26 05:53:13 INFO receipt_review Running OCR for 17 images (lang=chi_sim+eng)
+2025-12-26 05:53:21 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 05:53:21 INFO receipt_review No duplicate groups detected
+2025-12-26 06:06:28 INFO receipt_review Starting receipt review (dir=sep)
+2025-12-26 06:06:28 INFO receipt_review Found 17 images
+2025-12-26 06:06:28 INFO receipt_review Running OCR for 17 images (lang=chi_sim+eng)
+2025-12-26 06:06:37 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 06:06:37 INFO receipt_review No duplicate groups detected
+2025-12-26 06:07:18 INFO receipt_review Starting receipt review (dir=sep)
+2025-12-26 06:07:18 INFO receipt_review Found 17 images
+2025-12-26 06:07:18 INFO receipt_review Running OCR for 17 images (lang=chi_sim+eng)
+2025-12-26 06:07:26 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 06:07:26 INFO receipt_review No duplicate groups detected
+2025-12-26 07:45:08 INFO receipt_review Starting receipt review (dir=sep)
+2025-12-26 07:45:08 INFO receipt_review Found 17 images
+2025-12-26 07:45:08 INFO receipt_review Running OCR for 17 images (lang=chi_sim+eng)
+2025-12-26 07:45:16 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 07:45:16 INFO receipt_review No duplicate groups detected
+2025-12-26 07:50:36 INFO receipt_review Starting receipt review (dir=sep)
+2025-12-26 07:50:36 INFO receipt_review Found 17 images
+2025-12-26 07:50:36 INFO receipt_review Running OCR for 17 images (lang=chi_sim+eng)
+2025-12-26 07:50:44 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 07:50:44 INFO receipt_review No duplicate groups detected
+2025-12-26 07:57:08 INFO receipt_review Starting receipt review (dir=oct)
+2025-12-26 07:57:08 INFO receipt_review Found 25 images
+2025-12-26 07:57:08 INFO receipt_review Running OCR for 25 images (lang=chi_sim+eng)
+2025-12-26 07:57:18 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 07:57:18 INFO receipt_review No duplicate groups detected
+2025-12-26 08:31:30 INFO receipt_review Starting receipt review (dir=dec)
+2025-12-26 08:31:30 WARNING receipt_review No receipt images found in dec
+2025-12-26 08:32:02 INFO receipt_review Starting receipt review (dir=nov)
+2025-12-26 08:32:02 INFO receipt_review Found 9 images
+2025-12-26 08:32:02 INFO receipt_review Running OCR for 9 images (lang=chi_sim+eng)
+2025-12-26 08:32:07 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 08:32:07 INFO receipt_review No duplicate groups detected
+2025-12-26 09:23:31 INFO receipt_review Starting receipt review (dir=nov)
+2025-12-26 09:23:31 INFO receipt_review Found 9 images
+2025-12-26 09:23:31 INFO receipt_review Running OCR for 9 images (lang=chi_sim+eng)
+2025-12-26 09:23:36 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 09:23:36 INFO receipt_review No duplicate groups detected
+2025-12-26 09:27:16 INFO receipt_review Starting receipt review (dir=nov)
+2025-12-26 09:27:16 INFO receipt_review Found 10 images
+2025-12-26 09:27:16 INFO receipt_review Running OCR for 10 images (lang=chi_sim+eng)
+2025-12-26 09:27:21 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 09:27:21 INFO receipt_review No duplicate groups detected
+2025-12-26 09:27:30 INFO receipt_review Starting receipt review (dir=nov)
+2025-12-26 09:27:30 INFO receipt_review Found 10 images
+2025-12-26 09:27:30 INFO receipt_review Running OCR for 10 images (lang=chi_sim+eng)
+2025-12-26 09:27:35 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 09:27:35 INFO receipt_review No duplicate groups detected
+2025-12-26 09:31:52 INFO receipt_review Starting receipt review (dir=nov)
+2025-12-26 09:31:52 INFO receipt_review Found 10 images
+2025-12-26 09:31:52 INFO receipt_review Running OCR for 10 images (lang=chi_sim+eng)
+2025-12-26 09:31:57 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 09:31:57 INFO receipt_review No duplicate groups detected
+2025-12-26 09:36:32 INFO receipt_review Starting receipt review (dir=/Users/airyxiang/projects/scanner/nov)
+2025-12-26 09:36:32 INFO receipt_review Found 10 images
+2025-12-26 09:36:32 INFO receipt_review Running OCR for 10 images (lang=chi_sim+eng)
+2025-12-26 09:36:36 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 09:36:36 INFO receipt_review No duplicate groups detected
+2025-12-26 09:36:42 INFO receipt_review Starting receipt review (dir=/Users/airyxiang/projects/scanner/nov)
+2025-12-26 09:36:42 INFO receipt_review Found 10 images
+2025-12-26 09:36:42 INFO receipt_review Running OCR for 10 images (lang=chi_sim+eng)
+2025-12-26 09:36:47 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 09:36:47 INFO receipt_review No duplicate groups detected
+2025-12-26 14:04:44 INFO receipt_review Starting receipt review (dir=/Users/airyxiang/projects/scanner/nov)
+2025-12-26 14:04:44 INFO receipt_review Found 10 images
+2025-12-26 14:04:44 INFO receipt_review Running OCR for 10 images (engine=rapidocr)
+2025-12-26 14:04:44 ERROR receipt_review Processing failed
+Traceback (most recent call last):
+  File "/Users/airyxiang/projects/scanner/receipt_review.py", line 573, in main
+    items, dup_groups = process_receipts(
+                        ~~~~~~~~~~~~~~~~^
+        args.dir,
+        ^^^^^^^^^
+    ...<5 lines>...
+        logger=logger,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/airyxiang/projects/scanner/receipt_review.py", line 420, in process_receipts
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: rapidocr-onnxruntime is not installed. Install with: python -m pip install -r requirements.txt
+2025-12-26 14:06:25 INFO receipt_review Starting receipt review (dir=/Users/airyxiang/projects/scanner/nov)
+2025-12-26 14:06:25 INFO receipt_review Found 10 images
+2025-12-26 14:06:25 INFO receipt_review Running OCR for 10 images (engine=rapidocr)
+2025-12-26 14:07:24 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 14:07:24 INFO receipt_review No duplicate groups detected
+2025-12-26 14:10:47 INFO receipt_review Starting receipt review (dir=/Users/airyxiang/projects/scanner/nov)
+2025-12-26 14:10:47 INFO receipt_review Found 10 images
+2025-12-26 14:10:47 INFO receipt_review Running OCR for 10 images (engine=rapidocr)
+2025-12-26 14:10:48 INFO receipt_review OCR progress 1/10
+2025-12-26 14:10:51 INFO receipt_review OCR progress 5/10
+2025-12-26 14:10:56 INFO receipt_review OCR progress 10/10
+2025-12-26 14:10:56 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-26 14:10:56 INFO receipt_review No duplicate groups detected
+2025-12-29 15:59:19 INFO receipt_review Starting receipt review (dir=/Users/airyxiang/projects/scanner/nov)
+2025-12-29 15:59:19 INFO receipt_review Found 10 images
+2025-12-29 15:59:19 INFO receipt_review Running OCR for 10 images (engine=rapidocr)
+2025-12-29 15:59:21 INFO receipt_review OCR progress 1/10
+2025-12-29 15:59:24 INFO receipt_review OCR progress 5/10
+2025-12-29 15:59:28 INFO receipt_review OCR progress 10/10
+2025-12-29 15:59:28 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-29 15:59:28 INFO receipt_review No duplicate groups detected
+2025-12-29 16:01:20 INFO receipt_review Starting receipt review (dir=/Users/airyxiang/projects/scanner/dec)
+2025-12-29 16:01:20 INFO receipt_review Found 18 images
+2025-12-29 16:01:20 INFO receipt_review Running OCR for 18 images (engine=rapidocr)
+2025-12-29 16:01:22 INFO receipt_review OCR progress 1/18
+2025-12-29 16:01:25 INFO receipt_review OCR progress 5/18
+2025-12-29 16:01:29 INFO receipt_review OCR progress 10/18
+2025-12-29 16:01:34 INFO receipt_review OCR progress 15/18
+2025-12-29 16:01:36 INFO receipt_review OCR progress 18/18
+2025-12-29 16:01:36 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-29 16:01:36 INFO receipt_review No duplicate groups detected
+2025-12-29 16:14:55 INFO receipt_review Starting receipt review (dir=/Users/airyxiang/projects/scanner/dec)
+2025-12-29 16:14:55 INFO receipt_review Found 18 images
+2025-12-29 16:14:55 INFO receipt_review Running OCR for 18 images (engine=rapidocr)
+2025-12-29 16:14:56 INFO receipt_review OCR progress 1/18
+2025-12-29 16:15:00 INFO receipt_review OCR progress 5/18
+2025-12-29 16:15:03 INFO receipt_review OCR progress 10/18
+2025-12-29 16:15:09 INFO receipt_review OCR progress 15/18
+2025-12-29 16:15:11 INFO receipt_review OCR progress 18/18
+2025-12-29 16:15:11 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-29 16:15:11 INFO receipt_review No duplicate groups detected
+2025-12-29 16:17:47 INFO receipt_review Starting receipt review (dir=/Users/airyxiang/projects/scanner/dec)
+2025-12-29 16:17:47 INFO receipt_review Found 18 images
+2025-12-29 16:17:47 INFO receipt_review Running OCR for 18 images (engine=rapidocr)
+2025-12-29 16:17:49 INFO receipt_review OCR progress 1/18
+2025-12-29 16:17:52 INFO receipt_review OCR progress 5/18
+2025-12-29 16:17:55 INFO receipt_review OCR progress 10/18
+2025-12-29 16:18:00 INFO receipt_review OCR progress 15/18
+2025-12-29 16:18:02 INFO receipt_review OCR progress 18/18
+2025-12-29 16:18:02 INFO receipt_review Detecting exact duplicates (md5)
+2025-12-29 16:18:02 INFO receipt_review No duplicate groups detected
