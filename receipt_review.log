@@ -1,9 +1,0 @@
-2025-12-26 05:43:37 INFO receipt_review Starting receipt review (dir=sep)
-2025-12-26 05:43:37 INFO receipt_review Found 17 images
-2025-12-26 05:43:37 INFO receipt_review Running OCR for 17 images (lang=chi_sim+eng)
-2025-12-26 05:43:45 INFO receipt_review Detecting exact duplicates (md5)
-2025-12-26 05:43:45 INFO receipt_review No duplicate groups detected
-2025-12-29 15:58:46 INFO receipt_review Starting receipt review (dir=/Users/airyxiang/projects/scanner)
-2025-12-29 15:58:46 ERROR receipt_review Missing dependency: Pillow
-2025-12-29 15:58:53 INFO receipt_review Starting receipt review (dir=/Users/airyxiang/projects/scanner)
-2025-12-29 15:58:53 WARNING receipt_review No receipt images found in /Users/airyxiang/projects/scanner
